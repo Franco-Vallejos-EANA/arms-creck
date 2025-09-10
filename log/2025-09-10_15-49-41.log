@@ -1,0 +1,89 @@
+[2025-09-10 15:50:38] 
+            --------------------Record couldnt cross---------------------------
+        callsign: PSBYO
+        reg: PSBYO
+        Origen: SBFI
+        Destino: SBVT
+        departure_time: 2025-05-06 11:55:00+00:00
+        Arms que se asemejan:
+        
+        Empty DataFrame
+Columns: [index_rec, index_cronos, fuid, minimo, maximo, callsign, reg, dep_aero, arr_aero, flight_type, acft_type, distance, ett]
+Index: []
+        ----------------------------------------------------------------------            
+
+[2025-09-10 15:51:08] 
+            --------------------Record couldnt cross---------------------------
+        callsign: DAP921
+        reg: CCCHV
+        Origen: SCGZ
+        Destino: SCCI
+        departure_time: 2025-05-09 14:45:00+00:00
+        Arms que se asemejan:
+        
+        Empty DataFrame
+Columns: [index_rec, index_cronos, fuid, minimo, maximo, callsign, reg, dep_aero, arr_aero, flight_type, acft_type, distance, ett]
+Index: []
+        ----------------------------------------------------------------------            
+
+[2025-09-10 15:52:09] 
+            --------------------Record couldnt cross---------------------------
+        callsign: PSSLJ
+        reg: PSSLJ
+        Origen: SGAS
+        Destino: SBGL
+        departure_time: 2025-05-15 19:30:00+00:00
+        Arms que se asemejan:
+        
+        Empty DataFrame
+Columns: [index_rec, index_cronos, fuid, minimo, maximo, callsign, reg, dep_aero, arr_aero, flight_type, acft_type, distance, ett]
+Index: []
+        ----------------------------------------------------------------------            
+
+[2025-09-10 15:52:27] 
+            --------------------Record couldnt cross---------------------------
+        callsign: DAP721
+        reg: CCCLY
+        Origen: SCGZ
+        Destino: SCCI
+        departure_time: 2025-05-17 15:00:00+00:00
+        Arms que se asemejan:
+        
+        Empty DataFrame
+Columns: [index_rec, index_cronos, fuid, minimo, maximo, callsign, reg, dep_aero, arr_aero, flight_type, acft_type, distance, ett]
+Index: []
+        ----------------------------------------------------------------------            
+
+[2025-09-10 15:52:47] 
+            --------------------Record couldnt cross---------------------------
+        callsign: PSPLE
+        reg: PSPLE
+        Origen: SBNM
+        Destino: SDSJ
+        departure_time: 2025-05-19 19:00:00+00:00
+        Arms que se asemejan:
+        
+        Empty DataFrame
+Columns: [index_rec, index_cronos, fuid, minimo, maximo, callsign, reg, dep_aero, arr_aero, flight_type, acft_type, distance, ett]
+Index: []
+        ----------------------------------------------------------------------            
+
+[2025-09-10 15:54:48] 
+            --------------------Record couldnt cross---------------------------
+        callsign: PRHNZ
+        reg: PRHNZ
+        Origen: SUMU
+        Destino: SBFI
+        departure_time: 2025-06-01 15:30:00+00:00
+        Arms que se asemejan:
+        
+        Empty DataFrame
+Columns: [index_rec, index_cronos, fuid, minimo, maximo, callsign, reg, dep_aero, arr_aero, flight_type, acft_type, distance, ett]
+Index: []
+        ----------------------------------------------------------------------            
+
+[2025-09-10 15:54:53] 
+                        ---------------------Record couldnt cross---------------------------
+                        "Errores count: 6
+                        -----------------------------------------------------------------------
+                        

@@ -18,9 +18,8 @@ def get_bbdd_table_cronos(min_date, max_date):
         SELECT index_rec, index_cronos, fuid, minimo, maximo, callsign, reg, dep_aero, arr_aero, flight_type, acft_type, distance, ett
         FROM cte
         WHERE rn = 1
-            AND minimo >= DATEADD(DAY, 1, CAST('{min_date}' AS DATE))
-            AND minimo <= CAST('{max_date}' AS DATE)
-            AND DATEADD(MINUTE, 5, minimo) <= maximo
+            AND minimo >= DATEADD(MONTH, -1, CAST('{min_date}' AS DATE))
+            AND minimo <= DATEADD(MONTH, 1, CAST('{max_date}' AS DATE))
         ORDER BY minimo;
     """)
     columns = ["index_rec", "index_cronos", "fuid", "minimo", "maximo", "callsign", "reg", "dep_aero", "arr_aero", "flight_type", "acft_type", "distance", "ett"]

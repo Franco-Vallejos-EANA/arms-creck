@@ -34,11 +34,11 @@ def get_bbdd_table_cronos(min_date, max_date):
     on fm.enroute_invoice_id = led.id
     left join mtow_table_unique as ar
     on ar.registration_number = fm.item18_reg_num
-    where date_of_flight >= '2025-05-31'
-    and date_of_flight < '2025-06-30'
+    where date_of_flight > '2025-4-30'
+    and date_of_flight < '2025-06-1'
     order by fm.date_of_flight, fm.dep_time
     """)
-    columns = ["id","status","movement_type","spatia_fpl_object_id","date_of_flight","dep_time","flight_id","flight_type","aircraft_type","dep_ad","dest_ad","arrival_ad","item18_reg_num","actual_departure_time","fm.exempt_enroute_charges","led.invoice_number","invoice_amount","fm.actual_mtow","ar.mtow_override","datetime_dep"]
+    columns = ["id","status","movement_type","spatia_fpl_object_id","date_of_flight","dep_time","callsign","flight_type","aircraft_type","dep_aero","arr_aero","arrival_ad","reg","actual_departure_time","fm.exempt_enroute_charges","led.invoice_number","invoice_amount","fm.actual_mtow","ar.mtow_override","datetime_dep"]
     df = pd.DataFrame(data=result, columns=columns)
     
     df["datetime_dep"] = pd.to_datetime(df["datetime_dep"], errors="coerce", utc=True)
@@ -52,10 +52,10 @@ def init():
     df_ddbb["date_of_flight"] = pd.to_datetime(df_ddbb["date_of_flight"], errors="coerce", utc=True)
 
     
-    df_ddbb["flight_id"] = df_ddbb["flight_id"].apply(
+    df_ddbb["callsign"] = df_ddbb["callsign"].apply(
     lambda x : x.strip() if not is_empty(x) else x
 )
-    df_ddbb["item18_reg_num"] = df_ddbb["item18_reg_num"].apply(
+    df_ddbb["reg"] = df_ddbb["reg"].apply(
     lambda x : x.strip() if not is_empty(x) else x
 )
     guardar_df_csv(df_ddbb, 'arms_completo_actualizado.csv', "./")

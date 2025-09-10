@@ -9,8 +9,31 @@ pd.set_option('display.max_row', None)
 
 def init():
     Log(dir=r'.\log', console=True)
-    df = pd.read_excel("./df_arms_record.xlsx", "record_mached")
-    print(df)
-    
+    df = pd.read_excel("./analisis/mayo/ANALISIS_MAYO.xlsx", "record_mached")
+    # Detectar los repetidos en la columna
+    df_rep = df[
+    df["spatia_fpl_object_id"].notna() & 
+    df.duplicated("spatia_fpl_object_id", keep=False)
+]
+    print(df_rep)
+
+    df_clean = df_rep[
+        df_rep["flight_type"].str.strip().isin(["G", "S", "N", "X"]) &
+        (df_rep["callsign"].str.strip().str[:2] != "LQ") &
+        (
+            (
+                (~df["dep_aero"].str.strip().str[:2].isin(["SA", "ZZ"])) |
+                (~df["arr_aero"].str.strip().str[:2].isin(["SA", "ZZ"]))
+            ) 
+            &
+            (
+               (
+                ~df_rep["dep_aero"].str.strip().str.startswith("A") &
+                ~df_rep["arr_aero"].str.strip().str.startswith("A")
+                )
+            )
+        )
+        ]
+    guardar_df_csv(df_clean, "df_rep_clean.csv", "./" )
 if __name__ == "__main__":
     init()

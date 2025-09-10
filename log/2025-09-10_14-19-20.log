@@ -1,0 +1,42 @@
+[2025-09-10 14:19:20] 'minimo'
+                        id    status  movement_type  spatia_fpl_object_id  \
+1  2949343  INVOICED  INT_DEPARTURE                971613   
+
+             date_of_flight dep_time callsign flight_type aircraft_type  \
+1 2025-05-01 00:00:00+00:00     0000   UAL818           S          B772   
+
+  dep_aero arr_aero arrival_ad     reg  actual_departure_time  \
+1     SAEZ     KIAH       KIAH  N787UA                   12.0   
+
+   fm.exempt_enroute_charges led.invoice_number  invoice_amount  \
+1                        0.0          Liq043678        251728.2   
+
+   fm.actual_mtow  ar.mtow_override              datetime_dep  FUID_EQ  match  \
+1      328.488677               NaN 2025-05-01 00:00:00+00:00     <NA>  False   
+
+  First Nearest Waypoint OBSERVATION  
+1                    NaT         NaN  
+                id                                             2949343
+status                                        INVOICED
+movement_type                            INT_DEPARTURE
+spatia_fpl_object_id                            971613
+date_of_flight               2025-05-01 00:00:00+00:00
+dep_time                                          0000
+callsign                                        UAL818
+flight_type                                          S
+aircraft_type                                     B772
+dep_aero                                          SAEZ
+arr_aero                                          KIAH
+arrival_ad                                        KIAH
+reg                                             N787UA
+actual_departure_time                             12.0
+fm.exempt_enroute_charges                          0.0
+led.invoice_number                           Liq043678
+invoice_amount                                251728.2
+fm.actual_mtow                              328.488677
+ar.mtow_override                                   NaN
+datetime_dep                 2025-05-01 00:00:00+00:00
+FUID_EQ                                           <NA>
+match                                            False
+Name: 1, dtype: object
+                
